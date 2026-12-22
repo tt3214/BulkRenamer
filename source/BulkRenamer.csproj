@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>BulkRenamer</AssemblyName>
+    <RootNamespace>BulkRenamer</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>Bulk File Renamer</Product>
+    <Description>Renames many files at once, with a live preview and a one-click undo.</Description>
+  </PropertyGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>
